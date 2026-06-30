@@ -1,0 +1,329 @@
+<!DOCTYPE html><html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Noorjahan | AI & DS Portfolio</title><link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet"><style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#050505;
+overflow-x:hidden;
+color:white;
+}
+
+/* Animated Background */
+
+.bg{
+position:fixed;
+width:100%;
+height:100%;
+top:0;
+left:0;
+z-index:-3;
+background:
+linear-gradient(135deg,#000000,#111111,#1c1c1c);
+overflow:hidden;
+}
+
+.wave{
+position:absolute;
+width:200%;
+height:200%;
+background:
+radial-gradient(circle,#d4af37 1px,transparent 1px);
+background-size:30px 30px;
+animation:moveWave 18s linear infinite;
+opacity:.15;
+}
+
+.wave:nth-child(2){
+animation-duration:28s;
+transform:rotate(25deg);
+}
+
+@keyframes moveWave{
+0%{transform:translateX(-20%) translateY(-10%) rotate(0deg);}
+100%{transform:translateX(20%) translateY(10%) rotate(360deg);}
+}
+
+/* Floating AI Particles */
+
+.particle{
+position:absolute;
+border-radius:50%;
+background:#d4af37;
+animation:float 12s infinite linear;
+opacity:.5;
+}
+
+@keyframes float{
+0%{
+transform:translateY(100vh);
+}
+100%{
+transform:translateY(-100vh);
+}
+}
+
+/* Navbar */
+
+nav{
+position:fixed;
+width:100%;
+top:0;
+padding:20px;
+display:flex;
+justify-content:center;
+gap:40px;
+backdrop-filter:blur(15px);
+z-index:100;
+}
+
+nav a{
+color:#d4af37;
+text-decoration:none;
+font-weight:600;
+transition:.4s;
+}
+
+nav a:hover{
+color:white;
+text-shadow:0 0 15px gold;
+}
+
+/* Hero */
+
+.hero{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+flex-direction:column;
+padding:20px;
+}
+
+.hero h1{
+font-size:5rem;
+background:linear-gradient(90deg,#ffffff,#d4af37,#ffffff);
+background-size:300%;
+-webkit-background-clip:text;
+-webkit-text-fill-color:transparent;
+animation:shine 5s linear infinite;
+}
+
+@keyframes shine{
+0%{background-position:0%;}
+100%{background-position:300%;}
+}
+
+.hero h2{
+margin-top:15px;
+color:#cccccc;
+font-weight:300;
+}
+
+.typing{
+overflow:hidden;
+white-space:nowrap;
+border-right:3px solid gold;
+width:0;
+animation:typing 4s steps(40,end) forwards,
+blink .8s infinite;
+margin-top:20px;
+}
+
+@keyframes typing{
+from{width:0}
+to{width:100%}
+}
+
+@keyframes blink{
+50%{border-color:transparent;}
+}
+
+/* Glass Cards */
+
+section{
+padding:120px 10%;
+}
+
+.card{
+background:rgba(255,255,255,0.05);
+border:1px solid rgba(255,255,255,0.1);
+backdrop-filter:blur(20px);
+padding:40px;
+border-radius:25px;
+box-shadow:0 0 30px rgba(212,175,55,.2);
+transition:.5s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+box-shadow:0 0 50px rgba(212,175,55,.5);
+}
+
+h3{
+font-size:2rem;
+margin-bottom:20px;
+color:#d4af37;
+}
+
+p{
+line-height:1.8;
+color:#dddddd;
+}
+
+/* Skill Bars */
+
+.skill{
+margin-top:25px;
+}
+
+.bar{
+height:12px;
+background:#222;
+border-radius:20px;
+overflow:hidden;
+margin-top:10px;
+}
+
+.fill{
+height:100%;
+background:linear-gradient(90deg,#d4af37,#ffffff,#d4af37);
+background-size:200%;
+animation:shine 4s linear infinite;
+}
+
+/* Footer */
+
+footer{
+padding:40px;
+text-align:center;
+color:#aaa;
+}
+
+/* Scroll Animation */
+
+.hidden{
+opacity:0;
+transform:translateY(40px);
+transition:1s;
+}
+
+.show{
+opacity:1;
+transform:translateY(0);
+}
+</style></head><body><div class="bg">
+<div class="wave"></div>
+<div class="wave"></div>
+</div><nav>
+<a href="#about">About</a>
+<a href="#skills">Skills</a>
+<a href="#dream">Dream</a>
+<a href="#project">Project</a>
+</nav><section class="hero">
+<h1>NOORJAHAN</h1>
+<h2>First Year B.Sc AI & DS Student</h2>
+<p class="typing">Future AI Innovator • Programmer • Tech Enthusiast</p>
+</section><section id="about" class="hidden">
+<div class="card">
+<h3>About Me</h3>
+<p>
+Hello! I'm Noorjahan, a First Year B.Sc Artificial Intelligence & Data Science student.
+I am passionate about learning technology and exploring new innovations in the tech world.Although I scored average marks in my 12th standard examinations, I strongly believe that skills,
+curiosity, and continuous learning are more important for success.
+
+I enjoy solving problems, learning programming, and improving my knowledge every day.
+
+</p>
+</div>
+</section><section id="skills" class="hidden">
+<div class="card">
+<h3>My Interests</h3><div class="skill">
+Programming
+<div class="bar">
+<div class="fill" style="width:90%"></div>
+</div>
+</div><div class="skill">
+Mathematics
+<div class="bar">
+<div class="fill" style="width:95%"></div>
+</div>
+</div><div class="skill">
+Artificial Intelligence
+<div class="bar">
+<div class="fill" style="width:88%"></div>
+</div>
+</div><div class="skill">
+Technology Learning
+<div class="bar">
+<div class="fill" style="width:100%"></div>
+</div>
+</div></div>
+</section><section id="dream" class="hidden">
+<div class="card">
+<h3>My Dream</h3>
+<p>
+I want to become a successful technology innovator and entrepreneur.
+I admire Elon Musk because of his vision, determination, and ability to create technologies
+that impact millions of people.My goal is to build strong programming and AI skills and contribute to future innovations.
+
+</p>
+</div>
+</section><section id="project" class="hidden">
+<div class="card">
+<h3>My First AI Project</h3>
+<p>
+This portfolio website is my very first project created with the help of Artificial Intelligence.Building this project helped me understand how technology and AI can work together
+to create beautiful digital experiences.
+
+This is only the beginning of my journey in programming and AI.
+
+</p>
+</div>
+</section><footer>
+© 2026 Noorjahan | Built with HTML, CSS, JavaScript & AI
+</footer><script>
+
+/* Floating Particles */
+
+for(let i=0;i<50;i++){
+let p=document.createElement("div");
+p.classList.add("particle");
+
+let size=Math.random()*6+2;
+
+p.style.width=size+"px";
+p.style.height=size+"px";
+
+p.style.left=Math.random()*100+"%";
+
+p.style.animationDuration=
+(Math.random()*10+10)+"s";
+
+document.body.appendChild(p);
+}
+
+/* Scroll Reveal */
+
+const observer=new IntersectionObserver(entries=>{
+entries.forEach(entry=>{
+if(entry.isIntersecting){
+entry.target.classList.add("show");
+}
+});
+});
+
+document.querySelectorAll(".hidden")
+.forEach(el=>observer.observe(el));
+
+</script></body>
+</html>
